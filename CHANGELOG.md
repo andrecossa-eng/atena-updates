@@ -4,6 +4,24 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-14
+
+- **IA atualizada para o Gemini 3.8 Flash**, no lugar do 2.5 Flash.
+- **Testes automatizados voltaram a passar no GitHub**, após a correção de um
+  erro que impedia a suíte de rodar.
+- Organização do repositório do código: README atualizado com a interface atual e
+  arquivos gerados pelo ambiente do CLP fora do versionamento.
+
+## 2026-12-01
+
+- **Apresentação do TCC na banca final: nota máxima, sem nenhuma correção.**
+
+## 2026-11-27
+
+- Documentos do TCC reorganizados, com o manuscrito final e os slides da banca final.
+- Fichas técnicas Festo dos componentes da bancada (cilindro, válvula, bobina e
+  mangueira) adicionadas à base de manuais da ATENA.
+
 ## 2026-10-29
 
 - **MQTT ignora tópicos de projetos antigos.** O cache em disco e a sessão persistente do
