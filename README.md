@@ -5,6 +5,14 @@
 <h1 align="center">A.T.E.N.A.</h1>
 <p align="center"><i>Gêmeo digital cognitivo para equipamentos industriais</i></p>
 
+<p align="center">
+  <b>TCC apresentado em 01/12/2026: nota máxima, sem nenhuma correção.</b>
+</p>
+
+<p align="center">
+  <img src="assets/tela_principal.png" alt="Tela principal da ATENA, com o cilindro em 3D e o chat (dados fictícios)" width="820">
+</p>
+
 ---
 
 ## O que é
@@ -15,7 +23,7 @@ conversa com o operador — por texto ou por voz, respondendo ao nome "ATENA" �
 um modelo de linguagem (Gemini) que entende o contexto do equipamento e pode, com a
 confirmação do operador, acionar comandos reais.
 
-Projeto de TCC em Engenharia de Controle e Automação. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT ou Modbus
+Projeto desenvolvido como TCC em Engenharia de Controle e Automação. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT ou Modbus
 TCP — basta trocar o projeto configurado.
 
 ## Destaques
@@ -41,7 +49,7 @@ TCP — basta trocar o projeto configurado.
 Este repo existe só para acompanhar o **progresso** do projeto — changelog, decisões
 de design e (conforme forem ficando prontas) capturas de tela e vídeos.
 
-O código-fonte é privado (é um projeto pessoal/TCC em desenvolvimento ativo). Se você
+O código-fonte é privado (é um projeto pessoal, que nasceu como TCC). Se você
 tem interesse em ver o código, saber mais ou trocar uma ideia, me chama:
 
 - LinkedIn: [André Cossa](https://linkedin.com/in/andré-cossa-06830b324)
