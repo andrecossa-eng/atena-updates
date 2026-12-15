@@ -4,6 +4,29 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-15
+
+- **Começou o suporte a robôs industriais.** O robô é montado no editor 3D a partir das
+  peças (juntas em cadeia, com montagem automática e conferência eixo a eixo), a ATENA
+  **espelha o robô ao vivo** e pode mandá-lo para **posições salvas com nome**, sempre com
+  confirmação do operador. A IA nunca inventa coordenadas.
+- **OPC-UA como terceiro protocolo**, ao lado de MQTT e Modbus TCP: leitura por
+  assinatura (o servidor avisa quando muda), escrita conferida (tipo, faixa e acesso do nó)
+  e reconexão automática.
+- **Segurança no OPC-UA**: modos *Assinar* e *Assinar e criptografar*, com certificado
+  próprio da ATENA e confiança no servidor conferida pela impressão digital. Se o
+  certificado do servidor mudar, a ATENA se recusa a conectar. Erros de senha e de
+  certificado não são repetidos sozinhos, para não bloquear a conta.
+- **Modbus TCP agora é nos dois sentidos** (CLP -> ATENA e ATENA -> CLP), com modo de acesso
+  por registrador, validação, motivo claro quando a escrita falha e releitura para confirmar.
+  Validado num CLP real (Koyo CLICK): o comando da ATENA aciona a saída e o 3D acompanha.
+- **Animação do robô mais fluida**: projetos com robô leem o Modbus a 100 ms.
+- **Menos alarme falso**: eixo de robô não gera mais alerta de comportamento anômalo
+  nem de desvio físico.
+- **Modelos 3D pesados** carregam e viram robô sem travar a janela.
+- Planta: renomear direto na árvore e criar/remover equipamento pelo botão direito.
+- Testes automatizados com servidores Modbus e OPC-UA de verdade (591 testes na suíte).
+
 ## 2026-12-14
 
 - **IA atualizada para o Gemini 3.8 Flash**, no lugar do 2.5 Flash.

@@ -18,18 +18,21 @@
 ## O que é
 
 A ATENA é um aplicativo desktop que dá "voz" a um equipamento industrial: ela lê a
-telemetria em tempo real (MQTT ou Modbus TCP), mostra um viewer 3D do equipamento e
+telemetria em tempo real (MQTT, Modbus TCP ou OPC-UA), mostra um viewer 3D do equipamento e
 conversa com o operador — por texto ou por voz, respondendo ao nome "ATENA" — usando
 um modelo de linguagem (Gemini) que entende o contexto do equipamento e pode, com a
 confirmação do operador, acionar comandos reais.
 
-Projeto desenvolvido como TCC em Engenharia de Controle e Automação. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT ou Modbus
-TCP — basta trocar o projeto configurado.
+Projeto desenvolvido como TCC em Engenharia de Controle e Automação. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT, Modbus
+TCP ou OPC-UA — basta trocar o projeto configurado.
 
 ## Destaques
 
-- **MQTT e Modbus TCP** — fala com o equipamento por qualquer um dos dois
-  protocolos, escolhido por projeto, sem precisar de gateway/bridge no meio.
+- **MQTT, Modbus TCP e OPC-UA** — fala com o equipamento por qualquer um dos três
+  protocolos, escolhido por projeto, sem precisar de gateway/bridge no meio. O OPC-UA
+  tem modos seguros (assinatura e criptografia, com certificados).
+- **Robôs industriais (em desenvolvimento)** — o robô é montado no editor 3D, a ATENA
+  espelha as juntas ao vivo e leva o robô a posições salvas, sempre com confirmação.
 - **Assistente de voz com wake word** — "ATENA" ativa a escuta, resposta com voz neural.
 - **Ações reais só com confirmação** — a IA pode propor um comando, mas nada é
   publicado no equipamento sem o operador confirmar explicitamente.
