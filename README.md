@@ -44,6 +44,8 @@ TCP ou OPC-UA — basta trocar o projeto configurado.
 - **Validado em CLP real** — testado de ponta a ponta com um CLP Altus Nexto Xpress
   XP340 via MQTT com TLS 1.2.
 - **Viewer 3D** do equipamento, com múltiplos objetos e ferramentas de manipulação.
+- **Interface de programa de engenharia** — faixa de ferramentas, árvore do modelo,
+  cubo de vista e quatro temas; gera um executável para Windows.
 - **Configurável por projeto** — tópicos MQTT, comandos e modelos 3D não são fixos no
   código.
 

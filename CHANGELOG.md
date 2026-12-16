@@ -4,6 +4,22 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-16
+
+<img src="assets/abertura.png" alt="Nova tela de abertura da ATENA" width="620">
+
+- **A ATENA ganhou cara de programa de engenharia**: faixa de ferramentas, painéis
+  encaixados, ícones próprios e janela sem a barra do Windows, tudo seguindo o tema
+  escolhido.
+- **Nova identidade**: o Λ com um lado cheio (o equipamento real) e um vazado (o gêmeo
+  digital). Na tela de abertura, o lado real vai ganhando corpo enquanto o programa carrega.
+- **Cubo de vista novo**, com faces, arestas e quinas clicáveis (26 vistas).
+- **Prévia do movimento do robô**: antes de confirmar, uma figura transparente no 3D
+  mostra a pose de chegada.
+- **Executável para Windows** (primeira versão, ainda sem instalador).
+- Correções: textos e ícones cortados, mensagens longas do chat sem a última linha e a
+  pergunta de confirmação que abria atrás da tela de posições.
+
 ## 2026-12-15
 
 - **Começou o suporte a robôs industriais.** O robô é montado no editor 3D a partir das
