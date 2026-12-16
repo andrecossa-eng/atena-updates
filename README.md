@@ -23,7 +23,7 @@ conversa com o operador — por texto ou por voz, respondendo ao nome "ATENA" �
 um modelo de linguagem (Gemini) que entende o contexto do equipamento e pode, com a
 confirmação do operador, acionar comandos reais.
 
-Projeto desenvolvido como TCC em Engenharia de Controle e Automação. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT, Modbus
+Projeto desenvolvido inicialmente como TCC em Engenharia de Controle e Automação, mas agora pensado como produto. A ideia é que sirva qualquer equipamento com sensores/atuadores MQTT, Modbus
 TCP ou OPC-UA — basta trocar o projeto configurado.
 
 ## Destaques
