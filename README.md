@@ -17,7 +17,7 @@
 
 ## O que é
 
-A ATENA é um aplicativo desktop que dá "voz" a um equipamento industrial: ela lê a
+A ATENA é um sistema ciberfísico que dá "voz" a um equipamento industrial: ela lê a
 telemetria em tempo real (MQTT, Modbus TCP ou OPC-UA), mostra um viewer 3D do equipamento e
 conversa com o operador — por texto ou por voz, respondendo ao nome "ATENA" — usando
 um modelo de linguagem (Gemini) que entende o contexto do equipamento e pode, com a
