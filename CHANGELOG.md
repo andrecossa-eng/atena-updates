@@ -4,6 +4,23 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-17
+
+<img src="assets/tema_escuro.png" alt="ATENA no tema escuro, com o cilindro em 3D (dados fictícios)" width="620">
+
+- **Cada um usa a sua IA**: a ATENA não depende mais de uma chave própria. Na tela
+  *Assistente*, o usuário escolhe Google Gemini ou um provedor compatível com a OpenAI,
+  cola a própria chave (guardada no cofre de credenciais do Windows) e testa a conexão.
+  Também dá para usar sem IA.
+- **Instalador para Windows**, já testado num segundo computador.
+- **Projetos com ícone e duplo clique**: o arquivo `.atp` abre direto na ATENA, na janela
+  que já estiver aberta.
+- **Abertura fluida**: a tela de carregamento não trava mais enquanto o programa sobe.
+- **Temas claro e escuro com as cores da logo**.
+- Correções: a assistente desiste depois de um tempo quando o modelo não responde, em vez
+  de ficar muda, e uma falha na conexão OPC-UA segura que podia manter o programa aberto
+  em segundo plano.
+
 ## 2026-12-16
 
 <img src="assets/abertura.png" alt="Nova tela de abertura da ATENA" width="620">
