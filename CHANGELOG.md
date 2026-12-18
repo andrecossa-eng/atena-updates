@@ -4,6 +4,18 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-18
+
+- **Assistente mais clara quando algo falha**: o teste de conexão passou a esperar o mesmo
+  tempo do chat e diz se o problema é a chave ou o modelo (por exemplo, "a chave está certa,
+  mas o modelo está sobrecarregado"). O campo *Modelo* ganhou o botão **Listar modelos**,
+  que mostra os modelos que a chave do usuário pode usar.
+- **Instalador atualizado** com essas melhorias.
+- **Repositório do código em dia**: as fases do produto (robôs, interface nova, executável,
+  instalador e IA do usuário) foram reunidas na branch principal, e o README foi refeito
+  com os três protocolos, a interface atual e o instalador.
+- Uma lista de pendências do produto passou a ficar no próprio repositório do código.
+
 ## 2026-12-17
 
 <img src="assets/tema_escuro.png" alt="ATENA no tema escuro, com o cilindro em 3D (dados fictícios)" width="620">
