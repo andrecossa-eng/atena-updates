@@ -4,6 +4,24 @@ Registro de progresso do projeto ATENA, em ordem cronológica (mais recente prim
 Não é um changelog técnico linha a linha do código — é um resumo do que mudou, pra
 quem quiser acompanhar de fora.
 
+## 2026-12-22
+
+- **Sequências de posições do robô**: além de mandar o robô para uma posição salva, agora dá
+  para montar uma sequência, como *Home → Pegar peça → Soltar → Home*. A ATENA pergunta
+  **uma vez** (mostrando os passos e pedindo para conferir a área), manda **um número por vez**
+  e só manda o próximo quando o 3D mostra que o robô chegou na posição anterior. Se ele não
+  chegar a tempo, ou se os ângulos pararem de chegar, a sequência para e explica o motivo.
+  Funciona pela tela de posições, pelo chat, pela voz e pela IA, e o andamento ("passo 2 de 4")
+  aparece no rodapé com um botão para cancelar. Cancelar só para de mandar os próximos passos:
+  a ATENA não consegue parar o robô, e a tela avisa isso. Continuam sendo só números de
+  posição, nunca coordenadas.
+- **Modelo padrão da assistente trocado** para um mais rápido e estável (o anterior ficou fora
+  do ar por dias por sobrecarga). Quem já escolheu outro modelo continua com o dele.
+- **Instalador atualizado** com a novidade das sequências.
+- **Segurança do repositório**: chaves e senhas de teste saíram do código, e um teste
+  automático impede que voltem. O servidor de testes ganhou senha e certificados novos.
+- Testes do robô agora usam uma cópia própria do braço de exemplo.
+
 ## 2026-12-18
 
 - **Assistente mais clara quando algo falha**: o teste de conexão passou a esperar o mesmo
